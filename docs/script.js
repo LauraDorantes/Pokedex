@@ -1,4 +1,4 @@
-const API_URL = "https://pokedex-msrz.onrender.com";
+const API_URL = ""; // API integrada en la misma URL de Azure
 
 let pokemonActualId = null;
 

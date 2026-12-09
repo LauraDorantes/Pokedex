@@ -1,0 +1,15 @@
+{
+  "name": "Pokedex PWA",
+  "short_name": "Pokedex",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#1e1e2f",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
